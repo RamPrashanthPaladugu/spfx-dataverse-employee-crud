@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.18.0",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.12.0"
+    },
+    "version": "1.18.2",
+    "libraryName": "spfx-dataverse-crud-operations",
+    "libraryId": "9a0d821f-9724-414b-8368-35bf464b1d44",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "spfx-dataverse-crud-operations",
+    "solutionShortDescription": "spfx-dataverse-crud-operations description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

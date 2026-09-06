@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "dataverse-crud-operations-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/dataverseCrudOperations/DataverseCrudOperationsWebPart.js",
+          "manifest": "./src/webparts/dataverseCrudOperations/DataverseCrudOperationsWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "DataverseCrudOperationsWebPartStrings": "lib/webparts/dataverseCrudOperations/loc/{locale}.js"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spfx-dataverse-crud-operations-client-side-solution",
+    "id": "9a0d821f-9724-414b-8368-35bf464b1d44",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.18.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "spfx-dataverse-crud-operations description"
+      },
+      "longDescription": {
+        "default": "spfx-dataverse-crud-operations description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spfx-dataverse-crud-operations Feature",
+        "description": "The feature that activates elements of the spfx-dataverse-crud-operations solution.",
+        "id": "7c6b5fe4-c8d8-429e-86ec-b0b88bb27144",
+        "version": "1.0.0.0"
+      }
+    ],
+    "webApiPermissionRequests": [
+      {
+        "resource": "<your-dataverse-org-name>",
+        "scope": "user_impersonation"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spfx-dataverse-crud-operations.sppkg"
+  }
+}
