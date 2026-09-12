@@ -93,6 +93,8 @@ https://<your-tenant>.sharepoint.com/_layouts/15/workbench.aspx?debug=true&nored
 Add the **Employee Management** web part to the page, then edit it and set the **Dataverse
 environment URL** property (e.g. `https://your-org.crm.dynamics.com`) in the property pane.
 
+![Web part property pane — Dataverse environment URL](docs/images/DataverseConfiguration.png)
+
 ### 4. Deploying beyond the workbench
 
 ```
