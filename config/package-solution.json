@@ -3,7 +3,7 @@
   "solution": {
     "name": "spfx-dataverse-crud-operations-client-side-solution",
     "id": "9a0d821f-9724-414b-8368-35bf464b1d44",
-    "version": "1.0.0.0",
+    "version": "1.0.3.0",
     "includeClientSideAssets": true,
     "skipFeatureDeployment": true,
     "isDomainIsolated": false,
@@ -35,7 +35,7 @@
     ],
     "webApiPermissionRequests": [
       {
-        "resource": "<your-dataverse-org-name>",
+        "resource": "Dataverse",
         "scope": "user_impersonation"
       }
     ]
