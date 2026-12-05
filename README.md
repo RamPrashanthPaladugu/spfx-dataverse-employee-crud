@@ -1,5 +1,11 @@
 # Employee Management CRUD (SPFx + Microsoft Dataverse)
 
+![SPFx](https://img.shields.io/badge/SPFx-1.18.2-0078d4?logo=microsoftsharepoint&logoColor=white)
+![React](https://img.shields.io/badge/React-17-61dafb?logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-4.7-3178c6?logo=typescript&logoColor=white)
+![Dataverse](https://img.shields.io/badge/Microsoft-Dataverse-742774?logo=powerapps&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+
 A SharePoint Framework web part for managing employee records — create, view, update, delete,
 search, and filter — backed by a Microsoft Dataverse table instead of a spreadsheet or a loosely
 typed SharePoint list.
